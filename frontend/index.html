@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JD-RAG Local</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-label="JD-RAG chat workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Local RAG demo</p>
+            <h1>AT&amp;T, Cisco &amp; NVIDIA AI Grid Q&amp;A</h1>
+          </div>
+          <div class="status" id="status">Local TF-IDF</div>
+        </header>
+
+        <div class="suggestions" id="suggestions" aria-label="Suggested questions"></div>
+        <div class="chunk-bar" id="chunkBar" aria-label="JD sections"></div>
+
+        <section class="chat-panel">
+          <div class="messages" id="messages" aria-live="polite"></div>
+          <form class="composer" id="chatForm">
+            <input
+              id="queryInput"
+              type="text"
+              autocomplete="off"
+              placeholder="Ask about edge AI, IoT, NVIDIA infrastructure, security, or pilots"
+              aria-label="Question"
+            />
+            <button type="submit" title="Send question">Send</button>
+          </form>
+        </section>
+      </section>
+
+      <aside class="source-panel" aria-label="Retrieved sources">
+        <div class="source-header">
+          <p class="eyebrow">Retrieved context</p>
+          <h2>Sources</h2>
+        </div>
+        <div id="sources" class="sources empty">Ask a question to see retrieved JD sections.</div>
+      </aside>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,3 @@
+# Optional paid-cloud dependencies.
+# Do not install or use these unless you intentionally enable AWS mode.
+boto3>=1.34
