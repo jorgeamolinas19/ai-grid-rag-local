@@ -50,7 +50,7 @@ http://localhost:8000
 
 The notebooks are the ML backend workflow:
 
-1. `notebooks/01_ingest_chunk_index.ipynb` loads and validates the 13 JD sections.
+1. `notebooks/01_ingest_chunk_index.ipynb` loads and validates the 13 product sections.
 2. `notebooks/02_retrieve_and_answer.ipynb` builds the TF-IDF retriever and grounded answer loop.
 
 If Jupyter is not installed yet, install it locally with free packages:
@@ -101,6 +101,8 @@ Accepts Markdown text with `## Section Name` headings and reloads the local in-m
 ## Notes
 
 This is a free local portfolio version of the original spec. The architecture still mirrors a production RAG system: ingestion, chunking, indexing, retrieval, answer generation, source attribution, and UI visualization.
+
+For a deeper explanation of each component and the reasoning behind the design, see [docs/COMPONENT_LOGIC_REPORT.md](docs/COMPONENT_LOGIC_REPORT.md).
 
 ## Architecture
 
